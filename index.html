@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mert Buzluk — Computer Engineering Student</title>
+  <meta name="description" content="Mert Buzluk, Computer Engineering student at Abdullah Gül University, building projects in cybersecurity and AI.">
+  <meta name="theme-color" content="#07080d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Share previews (Open Graph / Twitter).
+       TODO after publishing: replace https://YOUR-SITE-URL with the real site address (3 places below). -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mert Buzluk — Computer Engineering Student">
+  <meta property="og:description" content="Computer Engineering student at Abdullah Gül University, building projects in cybersecurity and AI.">
+  <meta property="og:url" content="https://YOUR-SITE-URL/">
+  <meta property="og:image" content="https://YOUR-SITE-URL/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mert Buzluk — Cybersecurity &amp; AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mert Buzluk — Computer Engineering Student">
+  <meta name="twitter:description" content="Computer Engineering student at Abdullah Gül University, building projects in cybersecurity and AI.">
+  <meta name="twitter:image" content="https://YOUR-SITE-URL/og-image.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <!-- Reusable icons (referenced with <use href="#i-...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6 8.5-6"/></g></symbol>
+  </svg>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- ================= TOP TAB BAR =================
+       Sticks to the top of the screen. Each link opens one tab (section)
+       instead of scrolling to it; see setupTabs() in main.js. -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#about" class="logo"><span class="logo-mark">~/</span>mert</a>
+      <nav class="tab-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#focus">Focus Areas</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Leadership</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- ================= SIDEBAR (name, intro, social links) ================= -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <h1 class="name">Mert Buzluk<span class="gradient-text">.</span></h1>
+        <p class="role">Computer Engineering Student</p>
+        <p class="intro">
+          I build software at the intersection of
+          <span class="gradient-text">cybersecurity and AI</span>,
+          turning ideas into systems that work.
+        </p>
+      </div>
+
+      <ul class="social">
+        <li>
+          <a href="https://github.com/mertbuzluk" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg class="icon"><use href="#i-github"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/mert-buzluk-40a65b39a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg class="icon"><use href="#i-linkedin"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:mert.buzluk@agu.edu.tr" aria-label="Email">
+            <svg class="icon"><use href="#i-mail"/></svg>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ================= CONTENT ================= -->
+    <main class="content">
+      <!-- Every .tab-panel is one tab: only the active one is shown (main.js + style.css).
+           Without JavaScript all sections stay visible, like the old one-page layout. -->
+
+      <!-- ABOUT -->
+      <section id="about" class="section tab-panel">
+        <div class="section-head reveal">
+          <span class="section-index">01</span>
+          <h2>About</h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm Mert, a second-year Computer Engineering student at Abdullah Gül University.
+            I'm drawn to two fields that increasingly shape each other:
+            <strong>cybersecurity</strong> and <strong>artificial intelligence</strong>.
+          </p>
+          <p>
+            I don't just study them, I build in them. I actively work on projects in both
+            areas, and what I enjoy most is creating new technology: taking an idea from a
+            rough sketch to something that actually runs.
+          </p>
+        </div>
+
+        <!-- Highlighted callout so visitors don't miss it; the link opens the Contact tab -->
+        <div class="about-callout reveal">
+          <p class="about-callout-title">Great things get built <span class="gradient-text">together.</span></p>
+          <p>From leading a team at IEEE to racing hackathon deadlines, I'm at my best next to people who care about what they make.</p>
+          <a href="#contact" class="about-callout-link">Building something interesting? Let's talk <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Studying</dt><dd>Computer Engineering</dd></div>
+          <div><dt>University</dt><dd>Abdullah Gül University</dd></div>
+          <div><dt>Year</dt><dd>2nd year</dd></div>
+          <div><dt>Role</dt><dd>Vice President, IEEE AGÜ</dd></div>
+          <div><dt>Focus</dt><dd>Cybersecurity &middot; AI</dd></div>
+        </dl>
+      </section>
+
+      <!-- FOCUS AREAS (was a sub-part of About, now its own tab) -->
+      <section id="focus" class="section tab-panel">
+        <div class="section-head reveal">
+          <span class="section-index">02</span>
+          <h2>Focus Areas</h2>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h4>Cybersecurity</h4>
+            <p>Understanding how systems can be attacked, and designing them so they hold up when it matters.</p>
+          </article>
+          <article class="focus-card reveal">
+            <div class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M10 10h4v4h-4zM9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg>
+            </div>
+            <h4>Artificial Intelligence</h4>
+            <p>Building intelligent tools and exploring how AI can be used effectively, and safely.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section tab-panel">
+        <div class="section-head reveal">
+          <span class="section-index">03</span>
+          <h2>Projects</h2>
+        </div>
+        <div id="project-list" class="project-grid">
+          <!-- Filled in by main.js from projects.js -->
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section tab-panel">
+        <div class="section-head reveal">
+          <span class="section-index">04</span>
+          <h2>Skills</h2>
+        </div>
+        <ul id="skill-list" class="skill-grid">
+          <!-- Filled in by main.js from skills.js -->
+        </ul>
+      </section>
+
+      <!-- LEADERSHIP & EXPERIENCE -->
+      <section id="experience" class="section tab-panel">
+        <div class="section-head reveal">
+          <span class="section-index">05</span>
+          <h2>Leadership &amp; Experience</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="mono">IEEE AGÜ Student Branch</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Vice President</h3>
+              <p>
+                Organising technical trips and on-campus events for the student branch,
+                and coordinating the team that makes them happen.
+              </p>
+              <ul class="tags">
+                <li>Event Organisation</li>
+                <li>Team Coordination</li>
+                <li>Leadership</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="mono">Hackathons</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Active Participant</h3>
+              <p>
+                Regularly taking part in hackathons, building projects under time pressure
+                with diverse teams.
+              </p>
+              <ul class="tags">
+                <li>Rapid Prototyping</li>
+                <li>Teamwork</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section tab-panel">
+        <div class="section-head reveal">
+          <span class="section-index">06</span>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact-card reveal">
+          <p class="contact-kicker mono">Let's connect</p>
+          <p class="contact-lead">
+            Have an idea, a project, or just want to talk about security and AI?
+            My inbox is always open.
+          </p>
+          <div class="contact-links">
+            <a class="contact-link" href="https://github.com/mertbuzluk" target="_blank" rel="noopener">
+              <span class="contact-label">github</span>
+              <span class="contact-value">github.com/mertbuzluk</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/mert-buzluk-40a65b39a/" target="_blank" rel="noopener">
+              <span class="contact-label">linkedin</span>
+              <span class="contact-value">linkedin.com/in/mert-buzluk</span>
+            </a>
+            <a class="contact-link" href="mailto:mert.buzluk@agu.edu.tr">
+              <span class="contact-label">email</span>
+              <span class="contact-value">mert.buzluk@agu.edu.tr</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Mert Buzluk</p>
+        <p class="mono">Built with HTML, CSS &amp; JS</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="projects.js"></script>
+  <script src="skills.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

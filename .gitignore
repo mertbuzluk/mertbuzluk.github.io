@@ -1,0 +1,15 @@
+# Claude Code oturum notları (kişisel, siteyle ilgisi yok)
+.remember/
+.claude/
+
+# İşletim sistemi çöp dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editör ayarları
+.vscode/
+.idea/
+
+# Olası Node.js kalıntıları
+node_modules/
